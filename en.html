@@ -13,6 +13,7 @@
   --bg:#EEF5FD; --surface:#FFFFFF; --sunk:#E1EDFA; --ink:#0B2545; --muted:#4A6283; --line:#C9DBF0;
   --fjord:#1565C0; --salmon:#E8613C; --salmon-soft:#FBE3DA;
   --blue-1:#0A2A5E; --blue-2:#1565C0; --blue-3:#42A5F5; --blue-4:#BBDEFB; --alt:#F6FAFF;
+  --s1:#1565C0; --s2:#00796B; --s3:#3949AB; --s4:#AD1457; --s5:#2E7D32; --s6:#7B1FA2; --s7:#00738A; --s8:#C2410C; --s9:#8A5A00; --s10:#C0392B; --s11:#4D7C0F; --s12:#455A75; --g1:#1565C0; --g2:#00796B; --g3:#B54708; --g4:#7B1FA2; --g5:#AD1457; --on-c:#fff;
   --ok:#2C8A57; --acc:#86BFA0; --warn:#C68A0A; --crit:#C23A3A;
   --ok-bg:#DCEFE3; --warn-bg:#F7EBCB; --crit-bg:#F6DADA;
   --no3:#1F9E8A; --v-top:#F5FAFF; --v-bot:#CFE3F7;
@@ -24,12 +25,14 @@
   --bg:#07152B; --surface:#0E2140; --sunk:#0A1A34; --ink:#E4EEFB; --muted:#93A9C9; --line:#1F3A63;
   --fjord:#64B5F6; --salmon:#F0866A; --salmon-soft:#3A2420;
   --blue-1:#041026; --blue-2:#0D3B7A; --blue-3:#64B5F6; --blue-4:#1F3A63; --alt:#0A1A33;
+  --s1:#64B5F6; --s2:#4DD0B8; --s3:#9FA8F5; --s4:#F48FB1; --s5:#81C995; --s6:#CE93E8; --s7:#5DD3E8; --s8:#FFAB7A; --s9:#F2C14E; --s10:#FF9A8D; --s11:#B5D86A; --s12:#A9BAD1; --g1:#64B5F6; --g2:#4DD0B8; --g3:#FFB067; --g4:#CE93E8; --g5:#F48FB1; --on-c:#04122A;
   --ok:#5DC48B; --acc:#3E7A5A; --warn:#E3B440; --crit:#EE6C6C;
   --ok-bg:#163527; --warn-bg:#3A2F12; --crit-bg:#3D1C1C; --no3:#4FD1B5; --v-top:#132C52; --v-bot:#050F20; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#07152B; --surface:#0E2140; --sunk:#0A1A34; --ink:#E4EEFB; --muted:#93A9C9; --line:#1F3A63;
   --fjord:#64B5F6; --salmon:#F0866A; --salmon-soft:#3A2420;
   --blue-1:#041026; --blue-2:#0D3B7A; --blue-3:#64B5F6; --blue-4:#1F3A63; --alt:#0A1A33;
+  --s1:#64B5F6; --s2:#4DD0B8; --s3:#9FA8F5; --s4:#F48FB1; --s5:#81C995; --s6:#CE93E8; --s7:#5DD3E8; --s8:#FFAB7A; --s9:#F2C14E; --s10:#FF9A8D; --s11:#B5D86A; --s12:#A9BAD1; --g1:#64B5F6; --g2:#4DD0B8; --g3:#FFB067; --g4:#CE93E8; --g5:#F48FB1; --on-c:#04122A;
   --ok:#5DC48B; --acc:#3E7A5A; --warn:#E3B440; --crit:#EE6C6C;
   --ok-bg:#163527; --warn-bg:#3A2F12; --crit-bg:#3D1C1C; --no3:#4FD1B5; --v-top:#132C52; --v-bot:#050F20; color-scheme:dark}
 
@@ -302,8 +305,8 @@ tbody tr:hover td{background:var(--sunk)}
 .fab button:hover{transform:translateY(-2px)}
 .fab .top{opacity:0;pointer-events:none}
 .fab .top.show{opacity:1;pointer-events:auto}
-:root[data-theme="dark"] .nav a.sec,:root[data-theme="dark"] .fab button,:root[data-theme="dark"] .tbtn.solid,:root[data-theme="dark"] .tour-n,:root[data-theme="dark"] .pin b,:root[data-theme="dark"] th{color:#04122A}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .nav a.sec,:root:not([data-theme="light"]) .fab button,:root:not([data-theme="light"]) .tbtn.solid,:root:not([data-theme="light"]) .tour-n,:root:not([data-theme="light"]) .pin b,:root:not([data-theme="light"]) th{color:#04122A}}
+:root[data-theme="dark"] .fab button,:root[data-theme="dark"] .tbtn.solid,:root[data-theme="dark"] .tour-n,:root[data-theme="dark"] .pin b,:root[data-theme="dark"] th{color:#04122A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .fab button,:root:not([data-theme="light"]) .tbtn.solid,:root:not([data-theme="light"]) .tour-n,:root:not([data-theme="light"]) .pin b,:root:not([data-theme="light"]) th{color:#04122A}}
 footer{background:linear-gradient(160deg,var(--blue-1),var(--blue-2));color:#DCEBFB;padding-block:48px 64px;margin-top:40px}
 footer .wrap{display:grid;gap:8px;font-size:.92rem}
 footer b{font-family:var(--f-display);font-size:1.2rem;color:#fff;font-weight:600}
@@ -371,6 +374,115 @@ input[type=range]{height:28px;cursor:pointer}
 .langsw a:not(.on):hover{background:var(--sunk);color:var(--ink)}
 .nav .wrap{padding-right:150px}
 @media (max-width:520px){.langsw a span{display:none}.langsw a{padding:5px 7px}.nav .wrap{padding-right:96px}}
+
+/* Colores por sección */
+#simulador,.nav a[href="#simulador"],.tile[href="#simulador"]{--c:var(--s1)}
+#resumen,.nav a[href="#resumen"],.tile[href="#resumen"]{--c:var(--s2)}
+#fichas,.nav a[href="#fichas"],.tile[href="#fichas"]{--c:var(--s3)}
+#interacciones,.nav a[href="#interacciones"],.tile[href="#interacciones"]{--c:var(--s4)}
+#biofiltro,.nav a[href="#biofiltro"],.tile[href="#biofiltro"]{--c:var(--s5)}
+#uv,.nav a[href="#uv"],.tile[href="#uv"]{--c:var(--s6)}
+#ozono,.nav a[href="#ozono"],.tile[href="#ozono"]{--c:var(--s7)}
+#bomba,.nav a[href="#bomba"],.tile[href="#bomba"]{--c:var(--s8)}
+#reacciones,.nav a[href="#reacciones"],.tile[href="#reacciones"]{--c:var(--s9)}
+#etapas,.nav a[href="#etapas"],.tile[href="#etapas"]{--c:var(--s10)}
+#quiz,.nav a[href="#quiz"],.tile[href="#quiz"]{--c:var(--s11)}
+#fuentes,.nav a[href="#fuentes"],.tile[href="#fuentes"]{--c:var(--s12)}
+main>section.block{border-top:6px solid var(--c);background:linear-gradient(180deg,color-mix(in srgb,var(--c) 10%,var(--bg)),var(--bg) 420px)}
+main>section.block:nth-of-type(even){background:linear-gradient(180deg,color-mix(in srgb,var(--c) 10%,var(--alt)),var(--alt) 420px)}
+section.block .sec-head .eyebrow{background:var(--c);color:var(--on-c)}
+section.block h2{color:var(--c)}
+.nav a.sec{background:var(--surface);color:var(--ink);border:1.5px solid color-mix(in srgb,var(--c) 45%,var(--line))}
+.nav a.sec::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:7px}
+.nav a.sec:hover{color:var(--c);border-color:var(--c);filter:none}
+.nav a.sec.active{background:var(--c);border-color:var(--c);color:var(--on-c)}
+.nav a.sec.active::before{background:var(--on-c)}
+.progress{background:linear-gradient(90deg,var(--s1),var(--s2),var(--s5),var(--s8),var(--s4),var(--s6))}
+.block .tour{border-left-color:var(--c)}
+.block .tour-n,.block .tbtn.solid,.block .tdots button[aria-current="true"]{background:var(--c)}
+.block .tbtn.solid{border-color:var(--c);color:var(--on-c)}
+.block .tour-n{color:var(--on-c)}
+.block .tbtn[aria-pressed="true"]{background:color-mix(in srgb,var(--c) 13%,var(--surface));color:var(--c);border-color:var(--c)}
+.block .tbtn:hover{border-color:var(--c)}
+.block th,.block .tbl-wrap th:first-child{background:var(--c);color:var(--on-c)}
+.block input[type=range]{accent-color:var(--c)}
+.block .ctl label output{color:var(--c);font-weight:600}
+.block .controls{border-top:5px solid var(--c)}
+.ro{background:color-mix(in srgb,var(--st,var(--c,var(--fjord))) 8%,var(--surface));border-color:color-mix(in srgb,var(--st,var(--c,var(--fjord))) 28%,var(--line))}
+.ro::before{width:6px;background:var(--st,var(--c,var(--line)))}
+td.n .ok,td.n .warn,td.n .crit{display:inline-block;padding:2px 9px;border-radius:8px;font-weight:600;color:var(--ink)}
+td.n .ok{background:var(--ok-bg)}td.n .warn{background:var(--warn-bg)}td.n .crit{background:var(--crit-bg)}
+/* Idea clave y experimento */
+.learn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:26px}
+.learn>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;padding:14px 16px;border-radius:16px;border:1.5px solid}
+.learn>div:only-child{grid-column:1/-1}
+.learn .em{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;background:var(--surface)}
+.learn b{display:block;font-family:var(--f-display);font-weight:600;font-size:1.08rem}
+.learn p{font-size:.95rem;line-height:1.5;color:var(--ink)}
+.learn .idea{background:color-mix(in srgb,var(--c) 12%,var(--surface));border-color:color-mix(in srgb,var(--c) 40%,var(--line))}
+.learn .idea b{color:var(--c)}
+.learn .try{background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 55%,var(--line))}
+.learn .try b{color:var(--g3)}
+@media (max-width:760px){.learn{grid-template-columns:minmax(0,1fr)}}
+/* Ruta de aprendizaje */
+.route{display:grid;gap:22px;margin-top:32px}
+.route h3{display:flex;align-items:center;gap:10px;font-size:1.2rem}
+.route h3 i{font-style:normal;flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--rc);color:var(--on-c);font-size:1.05rem}
+.route .tiles{margin-top:12px}
+.tile{border:1.5px solid color-mix(in srgb,var(--c) 35%,var(--line));background:color-mix(in srgb,var(--c) 9%,var(--surface));align-content:start}
+.tile:hover{border-color:var(--c)}
+.tile span{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:var(--c);margin-bottom:6px;font-size:1.45rem}
+.tile b{color:var(--c)}
+/* Fichas por grupo */
+[data-g="1"]{--gc:var(--g1)}[data-g="2"]{--gc:var(--g2)}[data-g="3"]{--gc:var(--g3)}[data-g="4"]{--gc:var(--g4)}[data-g="5"]{--gc:var(--g5)}
+.groups{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:12px;font-size:.88rem}
+.groups span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;background:var(--gc);margin-right:6px;vertical-align:-1px}
+.chip{border-color:color-mix(in srgb,var(--gc) 40%,var(--line));background:color-mix(in srgb,var(--gc) 9%,var(--surface))}
+.chip b{color:var(--gc)}
+.chip:hover{border-color:var(--gc)}
+.chip[aria-pressed="true"]{background:var(--gc);border-color:var(--gc);box-shadow:0 4px 14px color-mix(in srgb,var(--gc) 35%,transparent)}
+.chip[aria-pressed="true"] b,.chip[aria-pressed="true"] span{color:var(--on-c)}
+#cards .card{border-top:7px solid var(--gc)}
+#cards .card .sym{color:var(--gc)}
+#cards .card-head+.col>div{padding:14px 16px;border-radius:14px;background:color-mix(in srgb,var(--k) 9%,var(--surface));border-left:5px solid var(--k)}
+#cards .card-head+.col>div>h4{color:var(--k);font-size:1.08rem}
+#cards .card-head+.col li::marker{color:var(--k)}
+#cards .card-head+.col>div:nth-child(1){--k:var(--g1)}
+#cards .card-head+.col>div:nth-child(2){--k:var(--s10)}
+#cards .card-head+.col>div:nth-child(3){--k:var(--s5)}
+#cards .card-head+.col>div:nth-child(1)>h4::before{content:"🔎 "}
+#cards .card-head+.col>div:nth-child(2)>h4::before{content:"🐟 "}
+#cards .card-head+.col>div:nth-child(3)>h4::before{content:"🛠 "}
+#tblBody td:first-child{border-left:6px solid var(--gc)}
+#tblBody td:first-child a{color:var(--gc)}
+.rtrack{height:22px;border-radius:8px}
+/* Reacciones y etapas */
+.rx .panel{border-top:5px solid var(--pc)}
+.rx .panel h4{color:var(--pc)}
+.rx .panel:nth-child(6n+1){--pc:var(--s1)}.rx .panel:nth-child(6n+2){--pc:var(--s5)}.rx .panel:nth-child(6n+3){--pc:var(--s8)}.rx .panel:nth-child(6n+4){--pc:var(--s4)}.rx .panel:nth-child(6n+5){--pc:var(--s6)}.rx .panel:nth-child(6n){--pc:var(--s2)}
+.stage{border-top:7px solid var(--pc);background:color-mix(in srgb,var(--pc) 9%,var(--surface))}
+.stage b{color:var(--pc)}
+.stage:nth-child(1){--pc:var(--g3)}.stage:nth-child(2){--pc:var(--s10)}.stage:nth-child(3){--pc:var(--s5)}.stage:nth-child(4){--pc:var(--s1)}
+.slide li:nth-child(6n+1) .ico{background:#FFD54F;color:#4A3200}.slide li:nth-child(6n+2) .ico{background:#80DEEA;color:#00363D}.slide li:nth-child(6n+3) .ico{background:#FFAB91;color:#4E1500}.slide li:nth-child(6n+4) .ico{background:#C5E1A5;color:#1F3300}.slide li:nth-child(6n+5) .ico{background:#E1BEE7;color:#3A0A45}.slide li:nth-child(6n) .ico{background:#F8BBD0;color:#4A0A22}
+/* Cuestionario */
+.quiz{background:var(--surface);border:1px solid var(--line);border-top:7px solid var(--c);border-radius:20px;padding:22px;display:grid;gap:16px;max-width:780px;box-shadow:0 4px 18px rgba(10,42,94,.08)}
+.qtop{display:flex;justify-content:space-between;gap:10px;font-family:var(--f-display);font-weight:600;color:var(--muted)}
+.qbar{display:flex;gap:5px}.qbar i{flex:1;height:9px;border-radius:9px;background:var(--line)}.qbar i.y{background:var(--ok)}.qbar i.n{background:var(--crit)}.qbar i.c{background:var(--c)}
+.quiz h3{font-size:1.35rem;line-height:1.3}
+.qopts{display:grid;gap:10px}
+.qopts button{display:flex;gap:12px;align-items:center;text-align:left;font:inherit;color:var(--ink);background:var(--alt);border:2px solid var(--line);border-radius:14px;padding:11px 14px;min-height:52px;cursor:pointer}
+.qopts button:not(:disabled):hover{border-color:var(--c)}
+.qopts button:disabled{cursor:default}
+.qopts i{font-style:normal;flex:0 0 auto;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--c);color:var(--on-c);font-family:var(--f-display);font-weight:600}
+.qopts .good{background:var(--ok-bg);border-color:var(--ok)}.qopts .good i{background:var(--ok)}
+.qopts .bad{background:var(--crit-bg);border-color:var(--crit)}.qopts .bad i{background:var(--crit)}
+.qfb{border-radius:14px;padding:13px 16px;font-size:.97rem}.qfb.y{background:var(--ok-bg)}.qfb.n{background:var(--crit-bg)}
+.qfb b{font-family:var(--f-display);font-weight:600}
+.qscore{font-family:var(--f-display);font-weight:700;font-size:3.2rem;line-height:1;color:var(--c)}
+.quiz .tbtn{justify-self:start}
+
+.nav{padding-right:150px}.nav .wrap{padding-right:8px}
+@media (max-width:520px){.nav{padding-right:98px}.nav .wrap{padding-right:8px}.fab button{width:42px;height:42px}}
 
 /* Presentación */
 .pres{position:relative;min-height:100vh;min-height:100svh;display:grid;align-content:center;color:#fff;overflow:hidden;
@@ -502,17 +614,24 @@ input[type=range]{height:28px;cursor:pointer}
     </div>
   </div>
   <div class="wrap">
-    <div class="tiles">
-      <a class="tile" href="#simulador"><span>🎛</span><b>Simulator</b><small>NH₃, CO₂, O₂, TGP % and N₂ %</small></a>
+    <div class="route">
+    <div><h3 style="--rc:var(--s1)"><i>1</i>Start with the basics</h3><div class="tiles">
+      <a class="tile" href="#simulador"><span>🎛️</span><b>Simulator</b><small>NH₃, CO₂, O₂, TGP % and N₂ %</small></a>
       <a class="tile" href="#resumen"><span>📋</span><b>Range table</b><small>Optimal, caution, critical</small></a>
       <a class="tile" href="#fichas"><span>🧪</span><b>14 fact sheets</b><small>pH, O₂, TGP %, N₂ % and more</small></a>
-      <a class="tile" href="#interacciones"><span>🕸</span><b>Interactions</b><small>How they affect each other</small></a>
+      <a class="tile" href="#interacciones"><span>🕸️</span><b>Interactions</b><small>How they affect each other</small></a>
+    </div></div>
+    <div><h3 style="--rc:var(--s5)"><i>2</i>Explore the equipment in 3D</h3><div class="tiles">
       <a class="tile" href="#biofiltro"><span>🦠</span><b>3D biofilter</b><small>Model and nitrification</small></a>
       <a class="tile" href="#uv"><span>💡</span><b>3D UV reactor</b><small>Disinfection and dose</small></a>
       <a class="tile" href="#ozono"><span>🫧</span><b>3D ozone</b><small>Generation and injection</small></a>
-      <a class="tile" href="#bomba"><span>🌡</span><b>3D heat pump</b><small>Temperature control</small></a>
-      <a class="tile" href="#reacciones"><span>⚗</span><b>Reactions</b><small>The background chemistry</small></a>
+      <a class="tile" href="#bomba"><span>🌡️</span><b>3D heat pump</b><small>Temperature control</small></a>
+    </div></div>
+    <div><h3 style="--rc:var(--s8)"><i>3</i>Go deeper and check what you know</h3><div class="tiles">
+      <a class="tile" href="#reacciones"><span>⚗️</span><b>Reactions</b><small>The background chemistry</small></a>
       <a class="tile" href="#etapas"><span>🐟</span><b>Life stages</b><small>Egg, alevin, smolt</small></a>
+      <a class="tile" href="#quiz"><span>🏆</span><b>Test yourself</b><small>8 questions with explained answers</small></a>
+    </div></div>
     </div>
   </div>
 </header>
@@ -529,6 +648,7 @@ input[type=range]{height:28px;cursor:pointer}
     <a class="sec" href="#bomba">Heat pump</a>
     <a class="sec" href="#reacciones">Reactions</a>
     <a class="sec" href="#etapas">Life stages</a>
+    <a class="sec" href="#quiz">Quiz</a>
     <a class="sec" href="#fuentes">Sources</a>
   </div>
 </nav>
@@ -542,6 +662,7 @@ input[type=range]{height:28px;cursor:pointer}
       <h2>The pH dilemma in RAS</h2>
       <p>Raising pH lowers free CO₂ but increases the toxic NH₃ fraction. Lowering it does the opposite. Move the controls and see where your safe window is. The simulator also calculates <b>TGP %</b> and <b>N₂ %</b> from oxygen and the saturometer ΔP.</p>
     </div>
+    <div class="learn"><div class="idea"><span class="em">💡</span><div><b>Key idea</b><p>pH decides which of the two problems you have: at low pH it is CO₂; at high pH it is ammonia. You need the middle ground.</p></div></div><div class="try"><span class="em">🧪</span><div><b>Try it</b><p>Raise pH from 7.2 to 8.0. CO₂ falls about 6 times and NH₃ rises about 6 times, with the same TAN.</p></div></div></div>
     <div class="sim">
       <div class="panel controls">
         <div class="ctl"><label for="iT">Temperature <output id="oT"></output></label><input type="range" id="iT" min="2" max="20" step="0.5" value="12"></div>
@@ -592,6 +713,7 @@ input[type=range]{height:28px;cursor:pointer}
       <h2>Reference ranges for salmon in RAS</h2>
       <p>Guideline values for grow-out in freshwater or low-salinity brackish water. During incubation the margins are tighter for solids, iron and metals.</p>
     </div>
+    <div class="learn"><div class="idea"><span class="em">💡</span><div><b>Key idea</b><p>Read the table like a traffic light: green means carry on, yellow means check, and red means act right away.</p></div></div><div class="try"><span class="em">🧪</span><div><b>Try it</b><p>Tap a parameter name to open its full fact sheet.</p></div></div></div>
     <p class="tbl-hint">👉 Swipe the table sideways to see all columns.</p>
     <div class="tbl-wrap">
       <table>
@@ -610,7 +732,9 @@ input[type=range]{height:28px;cursor:pointer}
       <h2>What it is, what it does to salmon and how to control it</h2>
       <p>Fourteen fact sheets, one per parameter. Each explains what it is, how it affects salmon, how to control it and which range to work in.</p>
     </div>
+    <div class="learn"><div class="idea"><span class="em">💡</span><div><b>Key idea</b><p>The colour of each button shows which group the parameter belongs to. Those in the same group often move together.</p></div></div><div class="try"><span class="em">🧪</span><div><b>Try it</b><p>Start with O₂, pH and NH₃: they are the ones that can harm fish fastest.</p></div></div></div>
     <p class="chips-k">Choose a parameter:</p>
+    <div class="groups"><span data-g="1">Water balance</span><span data-g="2">Dissolved gases</span><span data-g="3">Waste and particles</span><span data-g="4">Metals</span><span data-g="5">Treatment</span></div>
     <div class="chips" id="chips"></div>
     <div class="cards one" id="cards"></div>
     <div class="fnav">
@@ -629,6 +753,7 @@ input[type=range]{height:28px;cursor:pointer}
       <h2>Network of effects between parameters</h2>
       <p>Tap a parameter to see what it moves and what moves it. <span style="color:var(--salmon);font-weight:600">Red</span>: increases. <span style="color:var(--fjord);font-weight:600">Blue</span>: decreases or protects. Grey boxes are the drivers of the system.</p>
     </div>
+    <div class="learn"><div class="idea"><span class="em">💡</span><div><b>Key idea</b><p>Correcting one parameter always moves others. Before acting, look at what else you will change.</p></div></div><div class="try"><span class="em">🧪</span><div><b>Try it</b><p>Tap “Biofilter” in the network: it lowers NH₃, but uses up oxygen and alkalinity and produces CO₂.</p></div></div></div>
     <div class="net">
       <div class="panel svgwrap" style="padding:12px"><svg id="netSvg" viewBox="0 0 780 530" role="img" aria-label="Network diagram of interactions between water quality parameters"></svg></div>
       <div class="panel relpanel" id="relPanel" aria-live="polite"></div>
@@ -644,6 +769,7 @@ input[type=range]{height:28px;cursor:pointer}
       <h2>MBBR biofilter model and nitrification</h2>
       <p>In a moving bed biofilm reactor (MBBR), thousands of plastic pieces (biocarriers) spin, driven by air. A biofilm of bacteria grows on them and turns toxic TAN into nitrate. Follow the molecules: they enter as ammonium (NH₄⁺), become nitrite (NO₂⁻) and leave as nitrate (NO₃⁻). Drag to rotate the model and turn off aeration to see what happens.</p>
     </div>
+    <div class="learn"><div class="idea"><span class="em">💡</span><div><b>Key idea</b><p>The biofilter is alive: its bacteria need oxygen, alkalinity and time to turn ammonium into nitrate.</p></div></div><div class="try"><span class="em">🧪</span><div><b>Try it</b><p>Turn off “Aeration” and wait half a minute: the “Outlet” bar fills with red because ammonium passes through untransformed.</p></div></div></div>
 
     <div class="bio-shell" id="bioShell">
       <div class="viewer" id="bioViewer">
@@ -770,6 +896,7 @@ input[type=range]{height:28px;cursor:pointer}
       <h2>Medium-pressure in-line UV reactor</h2>
       <p>Ultraviolet C light (200–280 nm) damages the DNA and RNA of bacteria, viruses and fungi so they cannot multiply. It adds no chemicals to the water. Explore the reactor, switch the lamps on and off and change the flow and water clarity to see how the dose changes.</p>
     </div>
+    <div class="learn"><div class="idea"><span class="em">💡</span><div><b>Key idea</b><p>Dose is light multiplied by time. Dirty water or too much flow means less dose, even with the lamp on.</p></div></div><div class="try"><span class="em">🧪</span><div><b>Try it</b><p>Raise the flow from 300 to 600 m³/h: the dose drops by half, from about 40 to 20 mJ/cm².</p></div></div></div>
 
     <div class="bio-shell" id="uvShell">
       <div class="viewer" id="uvViewer">
@@ -856,6 +983,7 @@ input[type=range]{height:28px;cursor:pointer}
       <h2>How ozone is generated and injected</h2>
       <p>Ozone (O₃) cannot be stored: it is made on the spot from oxygen with a high-voltage electrical discharge. It is then mixed with the water in a venturi injector and reacts in a contact column. Follow the molecules: O₂ (two red spheres) enters the generator and part of it leaves as O₃ (three light-blue spheres).</p>
     </div>
+    <div class="learn"><div class="idea"><span class="em">💡</span><div><b>Key idea</b><p>Ozone is made and used on the spot. It cleans water very well, but it must never reach the fish.</p></div></div><div class="try"><span class="em">🧪</span><div><b>Try it</b><p>Raise the feed from 100 to 300 kg/d: with the same generator the dose falls short and turns yellow.</p></div></div></div>
 
     <div class="bio-shell" id="o3Shell">
       <div class="viewer" id="o3Viewer">
@@ -931,6 +1059,7 @@ input[type=range]{height:28px;cursor:pointer}
       <h2>3D water-to-water heat pump</h2>
       <p>In a RAS, water temperature is controlled with heat pumps: they move heat from one water stream to another using a refrigerant that evaporates and condenses in a closed loop. Explore the compressor, plate heat exchangers and expansion valve, and calculate how much heat it delivers under your conditions.</p>
     </div>
+    <div class="learn"><div class="idea"><span class="em">💡</span><div><b>Key idea</b><p>A heat pump does not create heat: it moves it from one water stream to another. That is why it delivers more energy than it uses.</p></div></div><div class="try"><span class="em">🧪</span><div><b>Try it</b><p>Raise the water entering the condenser from 25 to 40 °C: the COP drops, because pushing the heat takes more work.</p></div></div></div>
     <div class="hp-frame">
       <iframe id="hpFrame" src="bomba-de-calor-en.html" title="3D water-to-water heat pump" loading="lazy" scrolling="no"></iframe>
     </div>
@@ -953,6 +1082,7 @@ input[type=range]{height:28px;cursor:pointer}
       <div class="eyebrow">09 · Background chemistry</div>
       <h2>Reactions that explain the interactions</h2>
     </div>
+    <div class="learn"><div class="idea"><span class="em">💡</span><div><b>Key idea</b><p>You do not need to memorize the equations: look at what is consumed (left) and what is produced (right).</p></div></div></div>
     <div class="rx">
       <div class="panel"><h4>Carbonate system</h4><div class="eq">CO₂ + H₂O ⇌ H⁺ + HCO₃⁻ ⇌ 2H⁺ + CO₃²⁻</div><p>pK₁ ≈ 6.45 and pK₂ ≈ 10.45 at 12 °C. With pH between 6 and 8.3 almost all alkalinity is HCO₃⁻, so CO₂ = HCO₃⁻·[H⁺]/K₁: for each unit pH drops, free CO₂ is multiplied by ~10 at the same alkalinity.</p></div>
       <div class="panel"><h4>Ammonium / ammonia equilibrium</h4><div class="eq">NH₄⁺ ⇌ NH₃ + H⁺ &nbsp;&nbsp; f = 1 / (10^(pKa − pH) + 1)</div><p>pKa = 0.0902 + 2729.92/(T + 273.2) ≈ 9.67 at 12 °C. Every 0.3 pH units roughly doubles the NH₃ fraction. Salinity slightly raises pKa and reduces NH₃.</p></div>
@@ -971,6 +1101,7 @@ input[type=range]{height:28px;cursor:pointer}
       <div class="eyebrow">10 · Sensitivity by life stage</div>
       <h2>Not all life stages tolerate the same</h2>
     </div>
+    <div class="learn"><div class="idea"><span class="em">💡</span><div><b>Key idea</b><p>The same value can be safe for a parr and dangerous for an egg. Always ask first: which stage do I have?</p></div></div></div>
     <div class="stages">
       <div class="stage"><b>Green / eyed egg</b><p>No gills: it exchanges gases through the chorion. Solids, Fe(OH)₃ and precipitates suffocate it. It needs very clean water (&lt; 2 NTU), high O₂ and no residual ozone.</p></div>
       <div class="stage"><b>Alevin / yolk sac</b><p>Newly formed gills, very sensitive to NH₃, metals and supersaturated gas. Calcium in the water matters for osmoregulation.</p></div>
@@ -980,11 +1111,44 @@ input[type=range]{height:28px;cursor:pointer}
   </div>
 </section>
 
+<section class="block" id="quiz">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">11 · Test yourself</div>
+      <h2>How much did you learn?</h2>
+      <p>Eight short questions. After each answer you will see the explanation and a link to review the topic.</p>
+    </div>
+    <div class="quiz" id="quizBox"></div>
+  </div>
+</section>
+<script>
+(function(){
+  var Q=[{"es": {"q": "Subes el pH de 7,2 a 8,0 sin cambiar nada más. ¿Qué pasa?", "o": ["Baja el CO₂ libre y sube el NH₃ tóxico", "Bajan los dos", "Sube el CO₂ y baja el NH₃"], "f": "Es el dilema del pH: al subirlo, más amonio pasa a la forma NH₃, que es la tóxica."}, "en": {"q": "You raise pH from 7.2 to 8.0 and change nothing else. What happens?", "o": ["Free CO₂ falls and toxic NH₃ rises", "Both fall", "CO₂ rises and NH₃ falls"], "f": "This is the pH dilemma: raising it turns more ammonium into NH₃, the toxic form."}, "a": 0, "l": "simulador"}, {"es": {"q": "¿En qué orden transforma el biofiltro el nitrógeno?", "o": ["Nitrato → nitrito → amonio", "Amonio → nitrito → nitrato", "Amonio → nitrato → nitrito"], "f": "Primero un grupo de bacterias forma nitrito, que es tóxico, y luego otro lo pasa a nitrato, mucho menos tóxico."}, "en": {"q": "In what order does the biofilter transform nitrogen?", "o": ["Nitrate → nitrite → ammonium", "Ammonium → nitrite → nitrate", "Ammonium → nitrate → nitrite"], "f": "First one group of bacteria forms nitrite, which is toxic, and then another turns it into nitrate, which is much less toxic."}, "a": 1, "l": "biofiltro"}, {"es": {"q": "Se corta el soplador del biofiltro. ¿Por qué es una emergencia?", "o": ["Porque sube demasiado el oxygen", "Porque el agua se congela", "Porque las bacterias se quedan sin oxygen y el amonio no se transforma"], "f": "La nitrificación necesita oxygen. Sin aire, además, los biocarriers dejan de moverse."}, "en": {"q": "The biofilter blower fails. Why is it an emergency?", "o": ["Because oxygen rises too much", "Because the water freezes", "Because the bacteria run out of oxygen and ammonium is not transformed"], "f": "Nitrification needs oxygen. Without air, the biocarriers also stop moving."}, "a": 2, "l": "biofiltro"}, {"es": {"q": "El TGP marca 106 %. ¿Qué riesgo hay?", "o": ["Enfermedad de la burbuja de gas", "Falta de alcalinidad", "Ninguno, está en rango óptimo"], "f": "Sobre 102 % hay que revisar: el exceso de gas, sobre todo nitrógeno, forma burbujas dentro del pez."}, "en": {"q": "TGP reads 106%. What is the risk?", "o": ["Gas bubble disease", "Lack of alkalinity", "None, it is in the optimal range"], "f": "Above 102% you need to check: excess gas, especially nitrogen, forms bubbles inside the fish."}, "a": 0, "l": "tgp"}, {"es": {"q": "¿Qué hace bajar la dosis de un reactor UV?", "o": ["Bajar el caudal", "Agua turbia y cuarzo sucio", "Limpiar la quartz sleeve"], "f": "La luz se pierde en las partículas y en la suciedad antes de llegar a los microorganismos."}, "en": {"q": "What lowers the dose of a UV reactor?", "o": ["Lowering the flow", "Turbid water and dirty quartz", "Cleaning the quartz sleeve"], "f": "Light is lost in particles and dirt before it reaches the microorganisms."}, "a": 1, "l": "uv"}, {"es": {"q": "¿Cuánto ozono residual puede llegar a los peces?", "o": ["Hasta 5 mg/L", "Unos 0,5 mg/L", "Prácticamente cero"], "f": "El ozono daña la branquia a centésimas de mg/L. Por eso se elimina con UV o desgasificación antes de los estanques."}, "en": {"q": "How much residual ozone may reach the fish?", "o": ["Up to 5 mg/L", "About 0.5 mg/L", "Practically zero"], "f": "Ozone damages the gills at hundredths of a mg/L. That is why it is removed with UV or degassing before the tanks."}, "a": 2, "l": "ozono"}, {"es": {"q": "La nitrificación gasta alcalinidad. ¿Qué se agrega normalmente para reponerla?", "o": ["Sodium bicarbonate", "Ozono", "Sulfato de cobre"], "f": "El NaHCO₃ repone la alcalinidad y evita que el pH se desplome."}, "en": {"q": "Nitrification uses up alkalinity. What is normally added to replace it?", "o": ["Sodium bicarbonate", "Ozone", "Copper sulphate"], "f": "NaHCO₃ restores alkalinity and prevents the pH from crashing."}, "a": 0, "l": "alc"}, {"es": {"q": "Una bomba de calor consume 15 kW y entrega 80 kW. ¿De dónde sale la diferencia?", "o": ["De un error de medición", "Del calor que le quita a otra agua", "De quemar refrigerante"], "f": "El evaporador absorbe calor de un agua y el condensador lo entrega en otra. La electricidad solo lo mueve."}, "en": {"q": "A heat pump uses 15 kW and delivers 80 kW. Where does the difference come from?", "o": ["From a measurement error", "From the heat it takes from another water stream", "From burning refrigerant"], "f": "The evaporator absorbs heat from one water stream and the condenser delivers it to another. Electricity only moves it."}, "a": 1, "l": "bomba"}],L=document.documentElement.lang==='en'?'en':'es',W={es:{p:'Pregunta',of:'de',ok:'¡Correcto!',no:'No es esa.',go:'Repasar este tema',nx:'Siguiente pregunta →',end:'Ver mi resultado',ag:'⟳ Intentar de nuevo',pts:'aciertos',m:['Buen comienzo: repasa las secciones y vuelve a intentarlo.','¡Muy bien! Revisa las que fallaste.','¡Excelente! Dominas lo esencial.']},
+    en:{p:'Question',of:'of',ok:'Correct!',no:'Not that one.',go:'Review this topic',nx:'Next question →',end:'See my result',ag:'⟳ Try again',pts:'correct',m:['Good start: review the sections and try again.','Very good! Check the ones you missed.','Excellent! You have mastered the essentials.']}}[L];
+  var box=document.getElementById('quizBox'),i=0,res=[];
+  function bar(){return '<div class="qbar">'+Q.map(function(_,k){return '<i class="'+(res[k]===true?'y':res[k]===false?'n':k===i?'c':'')+'"></i>';}).join('')+'</div>';}
+  function show(focus){
+    var hits=res.filter(Boolean).length;
+    if(i>=Q.length){box.innerHTML=bar()+'<div class="qscore">'+hits+' / '+Q.length+'</div><h3>'+W.m[hits>=7?2:hits>=5?1:0]+'</h3><button type="button" class="tbtn solid">'+W.ag+'</button>';
+      box.querySelector('button').onclick=function(){i=0;res=[];show(true);};return;}
+    var d=Q[i],x=d[L];
+    box.innerHTML='<div class="qtop"><span>'+W.p+' '+(i+1)+' '+W.of+' '+Q.length+'</span><span>'+hits+' '+W.pts+'</span></div>'+bar()+'<h3 tabindex="-1">'+x.q+'</h3><div class="qopts">'+x.o.map(function(o,k){return '<button type="button"><i>'+'ABC'[k]+'</i><span>'+o+'</span></button>';}).join('')+'</div><div aria-live="polite"></div>';
+    var bs=box.querySelectorAll('.qopts button');
+    bs.forEach(function(b,k){b.onclick=function(){var ok=k===d.a;res[i]=ok;bs.forEach(function(z,j){z.disabled=true;if(j===d.a)z.className='good';else if(j===k)z.className='bad';});
+      box.querySelector('.qbar').outerHTML=bar();
+      box.lastElementChild.innerHTML='<div class="qfb '+(ok?'y':'n')+'"><b>'+(ok?'✅ '+W.ok:'❌ '+W.no)+'</b> '+x.f+' <a href="#'+d.l+'">'+W.go+'</a></div>';
+      var n=document.createElement('button');n.type='button';n.className='tbtn solid';n.textContent=i===Q.length-1?W.end:W.nx;n.onclick=function(){i++;show(true);};box.appendChild(n);n.focus({preventScroll:true});};});
+    if(focus)box.querySelector('h3').focus({preventScroll:true});
+  }
+  show(false);
+})();
+</script>
+
 <!-- FUENTES -->
 <section class="block" id="fuentes">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">11 · Sources and limitations</div>
+      <div class="eyebrow">12 · Sources and limitations</div>
       <h2>Where the numbers come from</h2>
     </div>
     <ol class="refs">
@@ -1165,7 +1329,8 @@ const P = [
 
 /* ---------- TABLE ---------- */
 const tb=document.getElementById('tblBody');
-tb.innerHTML=P.map(p=>`<tr><td><a href="#${p.id}">${p.sym}</a> <span style="color:var(--muted)">${p.name}</span></td><td class="n">${p.unit.split('(')[0]}</td><td class="n"><span class="ok">${p.opt}</span></td><td class="n"><span class="warn">${p.warn}</span></td><td class="n"><span class="crit">${p.crit}</span></td><td>${p.ctl}</td></tr>`).join('');
+const GR={ph:1,alc:1,dur:1,co2:2,o2:2,tgp:2,n2:2,nh3:3,dbo:3,ntu:3,cu:4,fe:4,al:4,o3:5};
+tb.innerHTML=P.map(p=>`<tr data-g="${GR[p.id]}"><td><a href="#${p.id}">${p.sym}</a> <span style="color:var(--muted)">${p.name}</span></td><td class="n">${p.unit.split('(')[0]}</td><td class="n"><span class="ok">${p.opt}</span></td><td class="n"><span class="warn">${p.warn}</span></td><td class="n"><span class="crit">${p.crit}</span></td><td>${p.ctl}</td></tr>`).join('');
 
 /* ---------- CARDS ---------- */
 const fmt=v=>String(v);
@@ -1177,7 +1342,7 @@ function bar(b){
   return `<div class="rbar"><div class="rtrack" aria-hidden="true">${segs}</div><div class="rticks">${ticks}</div></div>`;
 }
 document.getElementById('cards').innerHTML=P.map(p=>`
-<article class="card" id="${p.id}">
+<article class="card" id="${p.id}" data-g="${GR[p.id]}">
   <div class="card-head">
     <h3><span class="sym">${p.sym}</span>${p.name}</h3>
     <div class="tags"><span class="tag s">Most sensitive: ${p.stage}</span>${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
@@ -1204,7 +1369,7 @@ document.getElementById('cards').innerHTML=P.map(p=>`
 (function(){
   const cardsEl=document.getElementById('cards'),chips=document.getElementById('chips'),ids=P.map(p=>p.id);
   let cur=0;
-  chips.innerHTML=P.map((p,i)=>`<button type="button" class="chip" data-i="${i}"><b>${p.sym}</b><span>${p.name}</span></button>`).join('');
+  chips.innerHTML=P.map((p,i)=>`<button type="button" class="chip" data-g="${GR[p.id]}" data-i="${i}"><b>${p.sym}</b><span>${p.name}</span></button>`).join('');
   const prev=document.getElementById('fPrev'),next=document.getElementById('fNext'),cnt=document.getElementById('fCnt'),allB=document.getElementById('fAll');
   function pick(i){cur=(i+P.length)%P.length;
     [].forEach.call(cardsEl.children,(c,j)=>c.classList.toggle('sel',j===cur));
